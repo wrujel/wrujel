@@ -110,6 +110,12 @@ currently:
 
 <table width="100%">
   <tr>
+    <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/intersection-observer-lazy-loading-patterns-77a494"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1796043713/740fa71ccbe91372.webp" width="72" height="72" /></a></td>
+    <td valign="top"><a href="https://blog.wrujel.com/intersection-observer-lazy-loading-patterns-77a494"><b>Lazy Loading Done Right With Intersection Observer</b></a><br><sub>Replace scroll-event hacks with the Intersection Observer API for lazy loading,…</sub></td>
+    <td align="right" valign="top"><sub>📅 Nov 30, 2026</sub><br><sub><code>frontend</code></sub><br><sub>⏱ 4 min read</sub></td>
+  </tr>
+  <tr><td colspan="3" height="6"></td></tr>
+  <tr>
     <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/view-transitions-api-native-page-animations-f35e4c"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1794971435/f3ec53c762db2e11.webp" width="72" height="72" /></a></td>
     <td valign="top"><a href="https://blog.wrujel.com/view-transitions-api-native-page-animations-f35e4c"><b>The View Transitions API: Native Page Animations</b></a><br><sub>How the View Transitions API replaces animation libraries for page and state cha…</sub></td>
     <td align="right" valign="top"><sub>📅 Nov 18, 2026</sub><br><sub><code>frontend</code></sub><br><sub>⏱ 4 min read</sub></td>
@@ -131,12 +137,6 @@ currently:
     <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/implementing-passkeys-webauthn-guide-a291c7"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1793156991/62c27b7164b5125e.webp" width="72" height="72" /></a></td>
     <td valign="top"><a href="https://blog.wrujel.com/implementing-passkeys-webauthn-guide-a291c7"><b>Implementing Passkeys: A Practical WebAuthn Guide</b></a><br><sub>A practical guide to implementing passkeys with WebAuthn, from registration cere…</sub></td>
     <td align="right" valign="top"><sub>📅 Oct 28, 2026</sub><br><sub><code>security</code></sub><br><sub>⏱ 4 min read</sub></td>
-  </tr>
-  <tr><td colspan="3" height="6"></td></tr>
-  <tr>
-    <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/replication-lag-read-replicas-hidden-cost-5c78d9"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1792552148/14107c224a14ed85.webp" width="72" height="72" /></a></td>
-    <td valign="top"><a href="https://blog.wrujel.com/replication-lag-read-replicas-hidden-cost-5c78d9"><b>Replication Lag: The Hidden Cost of Read Replicas</b></a><br><sub>Why read replicas introduce stale reads, how replication lag breaks consistency…</sub></td>
-    <td align="right" valign="top"><sub>📅 Oct 21, 2026</sub><br><sub><code>backend</code></sub><br><sub>⏱ 4 min read</sub></td>
   </tr>
   <tr><td colspan="3" height="6"></td></tr>
 </table>
