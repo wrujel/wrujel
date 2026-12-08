@@ -110,6 +110,12 @@ currently:
 
 <table width="100%">
   <tr>
+    <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/postgres-listen-notify-real-time-features-06ac68"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1796648578/a9a5b2f98d4b8856.webp" width="72" height="72" /></a></td>
+    <td valign="top"><a href="https://blog.wrujel.com/postgres-listen-notify-real-time-features-06ac68"><b>Real-Time Features with Postgres LISTEN/NOTIFY</b></a><br><sub>Use PostgreSQL's LISTEN/NOTIFY to push real-time updates to clients without addi…</sub></td>
+    <td align="right" valign="top"><sub>📅 Dec 7, 2026</sub><br><sub><code>backend</code></sub><br><sub>⏱ 4 min read</sub></td>
+  </tr>
+  <tr><td colspan="3" height="6"></td></tr>
+  <tr>
     <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/intersection-observer-lazy-loading-patterns-77a494"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1796043713/740fa71ccbe91372.webp" width="72" height="72" /></a></td>
     <td valign="top"><a href="https://blog.wrujel.com/intersection-observer-lazy-loading-patterns-77a494"><b>Lazy Loading Done Right With Intersection Observer</b></a><br><sub>Replace scroll-event hacks with the Intersection Observer API for lazy loading,…</sub></td>
     <td align="right" valign="top"><sub>📅 Nov 30, 2026</sub><br><sub><code>frontend</code></sub><br><sub>⏱ 4 min read</sub></td>
@@ -131,12 +137,6 @@ currently:
     <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/graphql-persisted-queries-performance-security-954452"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1793761802/80b735e772937683.webp" width="72" height="72" /></a></td>
     <td valign="top"><a href="https://blog.wrujel.com/graphql-persisted-queries-performance-security-954452"><b>GraphQL Persisted Queries: Smaller Payloads, Smaller Attack Surface</b></a><br><sub>How persisted queries shrink GraphQL payloads, unlock CDN caching, and close off…</sub></td>
     <td align="right" valign="top"><sub>📅 Nov 4, 2026</sub><br><sub><code>backend</code></sub><br><sub>⏱ 5 min read</sub></td>
-  </tr>
-  <tr><td colspan="3" height="6"></td></tr>
-  <tr>
-    <td width="76" align="center" valign="top"><a href="https://blog.wrujel.com/implementing-passkeys-webauthn-guide-a291c7"><img src="https://res.cloudinary.com/dwovtydne/image/upload/w_72,h_72,c_fill/f_auto,q_auto/v1793156991/62c27b7164b5125e.webp" width="72" height="72" /></a></td>
-    <td valign="top"><a href="https://blog.wrujel.com/implementing-passkeys-webauthn-guide-a291c7"><b>Implementing Passkeys: A Practical WebAuthn Guide</b></a><br><sub>A practical guide to implementing passkeys with WebAuthn, from registration cere…</sub></td>
-    <td align="right" valign="top"><sub>📅 Oct 28, 2026</sub><br><sub><code>security</code></sub><br><sub>⏱ 4 min read</sub></td>
   </tr>
   <tr><td colspan="3" height="6"></td></tr>
 </table>
