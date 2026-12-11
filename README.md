@@ -54,7 +54,7 @@ currently:
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="18"></sub>
 </td>
 <td align="center" valign="top" width="50%">
-<a href="https://wrujel.com"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1785810301%2Fb9a7a74524a4c014&w=600&h=300&fit=cover&n=30&output=webp" alt="portfolio" width="100%"></a>
+<a href="https://wrujel.com"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cdl_100%2Fv1796957607%2Fb21efe171f959033&w=600&h=300&fit=cover&n=30&output=webp" alt="portfolio" width="100%"></a>
 <br/>
 <a href="https://wrujel.com"><b>portfolio</b></a>
 <br/><sub>Personal developer portfolio built with Next.js 16 and React 19, localized in...</sub>
