@@ -46,6 +46,14 @@ currently:
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
+<a href="https://github.com/wrujel/vision-rust"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cdl_100%2Fv1798516321%2F97bc7917fed7659c&w=600&h=300&fit=cover&n=30&output=webp" alt="vision-rust" width="100%"></a>
+<br/>
+<a href="https://github.com/wrujel/vision-rust"><b>vision-rust</b></a>
+<br/><sub>Finds, follows and counts 80 kinds of things in YouTube videos while they pla...</sub>
+<br/><br/>
+<sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="18"></sub>
+</td>
+<td align="center" valign="top" width="50%">
 <a href="https://leetcode-ui.wilfredo-rujel.workers.dev/"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1785989726%2F470eb70fc73758d9&w=600&h=300&fit=cover&n=30&output=webp" alt="leetcode-ui" width="100%"></a>
 <br/>
 <a href="https://leetcode-ui.wilfredo-rujel.workers.dev/"><b>leetcode-ui</b></a>
@@ -53,6 +61,8 @@ currently:
 <br/><br/>
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="18"></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="https://wrujel.com"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cdl_100%2Fv1796957607%2Fb21efe171f959033&w=600&h=300&fit=cover&n=30&output=webp" alt="portfolio" width="100%"></a>
 <br/>
@@ -61,8 +71,6 @@ currently:
 <br/><br/>
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="18"></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="https://blog.wrujel.com"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1785809714%2F5cc6a61195de09e4&w=600&h=300&fit=cover&n=30&output=webp" alt="blog" width="100%"></a>
 <br/>
@@ -71,6 +79,8 @@ currently:
 <br/><br/>
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-MDX-555?style=flat-square&logo=mdx&logoColor=white" alt="MDX" height="18"></sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/wrujel/webpage-gpt"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1786733597%2F59e34c58e41dd2d1&w=600&h=300&fit=cover&n=30&output=webp" alt="webpage-gpt" width="100%"></a>
 <br/>
@@ -79,8 +89,6 @@ currently:
 <br/><br/>
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" height="18"></sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
 <a href="https://github.com/wrujel/admin-dashboard-next"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1785809504%2Fdcb3873879059085&w=600&h=300&fit=cover&n=30&output=webp" alt="admin-dashboard-next" width="100%"></a>
 <br/>
@@ -88,14 +96,6 @@ currently:
 <br/><sub>Real-time admin dashboard built with Next.js 16 and React 19, pairing generic...</sub>
 <br/><br/>
 <sub>⭐ 0 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="18"></sub>
-</td>
-<td align="center" valign="top" width="50%">
-<a href="https://github.com/wrujel/django-crud-react"><img src="https://wsrv.nl/?url=https%3A%2F%2Fres.cloudinary.com%2Fdwovtydne%2Fvideo%2Fupload%2Fw_600%2Ch_300%2Cc_limit%2Ce_loop%2Cq_auto%2Cf_gif%2Cfl_lossy%2Cdl_100%2Fv1785814401%2F082ad45496341154&w=600&h=300&fit=cover&n=30&output=webp" alt="django-crud-react" width="100%"></a>
-<br/>
-<a href="https://github.com/wrujel/django-crud-react"><b>django-crud-react</b></a>
-<br/><sub>Full-stack task manager pairing a Django REST Framework API with a React 19 a...</sub>
-<br/><br/>
-<sub>⭐ 2 &nbsp;•&nbsp; 🍴 0 &nbsp;•&nbsp; <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" height="18"></sub>
 </td>
 </tr>
 </table>
